@@ -12,7 +12,7 @@ services:
       - ./database-config:/data/configdb
 
   controller:
-    image: "jacobalberty/unifi:${TAG:-latest}"
+    image: jacobalberty/unifi:${TAG:-latest}
     restart: always
     depends_on:
       - mongo
