@@ -5,7 +5,7 @@ version: "2"
 services:
   portainer:
     container_name: portainer
-    image: portainer/portainer-ce
+    image: portainer/portainer-ce:alpine
     restart: always
     networks:
       - traefik_proxy
